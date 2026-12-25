@@ -2,6 +2,8 @@
 
 A modular desktop examination system developed as part of an academic software engineering team project. The application separates database access, domain models and validation, business services, and UI pages to keep the codebase organized and maintainable.
 
+> **My Contribution:** Focused on OOP modeling, input validation, and service-layer logic (`models.py` and `services.py`).
+
 ## Project Structure
 - `main.py` — Application entry point that launches the platform.
 - `config.py` — Configuration settings and validation constants (`USERNAME_MIN`, `PASSWORD_MIN`, `AGE_LIMITS`, `DURATION_RANGE`, etc.).
